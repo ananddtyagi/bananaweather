@@ -1,6 +1,6 @@
 # Banana Weather
 
-A weather app proof of concept showcasing a fun way to visualize weather data using Nano Banana Pro!
+A weather app proof of concept showcasing a fun way to visualize weather data using Gemini Imagen 4!
 
 Check it out at [bananaweather.vercel.app](https://bananaweather.vercel.app)!
 
