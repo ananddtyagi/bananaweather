@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Sun behind -->
+  <circle cx="24" cy="22" r="10" fill="#FFD93D"/>
+  <g stroke="#FFD93D" stroke-width="2.5" stroke-linecap="round">
+    <line x1="24" y1="4" x2="24" y2="8"/>
+    <line x1="8" y1="22" x2="12" y2="22"/>
+    <line x1="11" y1="9" x2="14" y2="12"/>
+    <line x1="11" y1="35" x2="14" y2="32"/>
+  </g>
+  <!-- Cloud in front -->
+  <path d="M48 44c3.3 0 6-2.7 6-6s-2.7-6-6-6c-.5 0-1 .1-1.5.2C45.1 27.3 40.8 24 35.5 24c-5.2 0-9.6 3.2-11.3 7.8-.7-.2-1.4-.3-2.2-.3-3.9 0-7 3.1-7 7s3.1 7 7 7h26z" fill="#D1D5DB"/>
+</svg>
